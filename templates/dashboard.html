@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+
+<h1>Welcome {{ session.username }}</h1>
+
+<a href="/profile/{{ session.user_id }}">
+My Profile
+</a>
+
+<br><br>
+
+<a href="/logout">
+Logout
+</a>
+
+</body>
+</html>
